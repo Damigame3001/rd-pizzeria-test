@@ -1,6 +1,6 @@
 from rubber_duck_pizzeria import create_app
 
-# RubberDuck Dev review smoke test.
+# RubberDuck Dev PR review smoke test.
 app = create_app()
 
 if __name__ == '__main__':
